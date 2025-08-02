@@ -1,0 +1,41 @@
+# viwer .gitignore
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+#NOTE: tracked directories are '@/'and 'dist', AND 'three' - to force 
+# version sync of three.js
+
+# dependencies, dev-dependencies
+# initial-commit: making these git-mananged to avoid npm install
+node_modules/      # dependencies
+
+#models/           # 3D models
+
+# API_KEYS
+.env
+
+# various notes examples and documentation
+~notes/
+
+# logs - console,etc.
+~logs/
+
+
+# https cedrtificates and https.conf.js
+ca.crt
+ca.key
+cert.crt
+cert.key
+https.conf.js
+
+# Vim swp-files
+*.swp
+*.swo
+
+# npm-debug
+npm-debug.log*
+
+
+# don't ignore .md
+!*.md
+
+

@@ -1,0 +1,22 @@
+{
+  "name": "server-client-js-craft.io",
+  "version": "1.0.0",
+  "description": "node client.js server.js",
+  "main": "client.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node client.js server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.5.0",
+    "openai": "^5.1.1"
+  },
+  "devDependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
